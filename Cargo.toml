@@ -1,0 +1,15 @@
+[package]
+name = "cd2discid"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "A command-line tool to compute the MusicBrainz DiscID of an audio CD"
+
+[dependencies]
+discid = "0.7.0"
+clap = { version = "4.6", features = ["derive"] }
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
