@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 description = "A command-line tool to compute the MusicBrainz DiscID of an audio CD"
+authors = ["Arneli Colwin <arnelicolwin@gmail.com>"]
 
 [dependencies]
 discid = "0.7.0"
